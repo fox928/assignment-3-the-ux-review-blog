@@ -7,6 +7,15 @@
         visibility: visible;
     }
 
+    nav {
+        width: 92%;
+        left: 4%;
+    }
+
+    .buteen button {
+        visibility: hidden;
+    }
+
     .buteen i {
         width: 50px;
         padding: 3%;
@@ -19,37 +28,107 @@
     }
 
     .buteen i:hover {
-        transform: translate(0, -2px);
-    }
-
-    .buteen button {
-        visibility: hidden;
+        transform: translateY(-2px);
     }
 
     .hero {
         margin-top: 7%;
     }
 
-    .container2,
-    .contriner-section-2,
-    .join-content,
-    .footer-1,
-    .footer-bottom,
-    .footer-top {
+    .container2 {
         display: flex;
         flex-direction: column;
+        align-items: stretch;
+        gap: 40px;
     }
 
-    nav {
-        width: 92%;
+    .right-container {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .right-container span {
+        font-size: clamp(42px, 10vw, 64px);
+        line-height: 1.05;
+    }
+
+    .right-container p {
+        width: 85%;
+        max-width: 100%;
+        font-size: 18px;
+        line-height: 1.5;
+    }
+
+    .INTEERO {
+        left: 0;
+        width: fit-content;
+        max-width: 100%;
+        height: auto;
+        min-height: 34px;
+        padding: 6px 10px;
+        margin: 0 0 16px;
+    }
+
+    .bt-1,
+    .bt-2 {
+        width: calc(50% - 8px);
+        height: auto;
+        min-height: 56px;
+        margin: 8px 4px 8px 0;
+        font-size: 14px;
+    }
+
+    .left-container {
+        width: 85%;
+        height: 35vh;
+        min-height: 220px;
+        margin: 20px auto;
+    }
+
+    .img {
+        height: 100%;
+        min-height: 220px;
     }
 
     .nav::after {
         width: 90px;
     }
 
+    .section-2 {
+        padding: 7% 5%;
+    }
+
+    .contriner-section-2 {
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    .left-part,
+    .right-part {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .header-section {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px;
+    }
+
     .header-section h3 {
         font-size: 40px;
+        line-height: 1.1;
+    }
+
+    .INTEERO-2 {
+        left: 0;
+        width: fit-content;
+        max-width: 100%;
+        height: auto;
+        padding: 6px 10px;
+        margin: 0;
     }
 
     article {
@@ -58,6 +137,16 @@
         width: 100%;
         height: auto;
         box-sizing: border-box;
+    }
+
+    .img-articles {
+        width: 100%;
+    }
+
+    .img-articles img {
+        display: block;
+        width: 100%;
+        height: auto;
     }
 
     .arcicl-spans {
@@ -71,26 +160,80 @@
     .left-span {
         display: flex;
         flex-direction: column;
-    }
-
-    .right-span {
-        align-self: flex-start;
+        gap: 6px;
     }
 
     .bt-11 {
         display: block;
-        width: 50%;
-        margin: 70px auto;
         position: static;
+        width: fit-content;
+        max-width: 100%;
+        margin: 40px auto;
+    }
+
+    .right-part {
+        position: static;
+        height: auto;
     }
 
     .ux-categories-box {
         display: block;
         width: 100%;
+        box-sizing: border-box;
     }
 
-    .join-right,
-    .join-left {
+    .ux-trend-card {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .ux-trend-title {
+        font-size: 26px;
+        white-space: normal;
+    }
+
+    .section-3,
+    .section-4 {
+        padding: 50px 5%;
+    }
+
+    .authors-header h3,
+    .join-header h3 {
+        font-size: clamp(32px, 8vw, 46px);
+    }
+
+    .authors-cards {
+        gap: 24px;
+    }
+
+    .author-card {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .join-content {
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    .join-left,
+    .join-right {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .footer-1,
+    .footer-top,
+    .footer-bottom {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .footer-left,
+    .footer-center,
+    .footer-right {
         width: 100%;
     }
 
@@ -103,5 +246,30 @@
     .footer-right input {
         width: 100%;
         box-sizing: border-box;
+    }
+
+    .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+}
+
+@media (max-width: 420px) {
+    .right-container span {
+        font-size: 42px;
+    }
+
+    .bt-1,
+    .bt-2 {
+        font-size: 12px;
+    }
+
+    .arcicl-spans {
+        flex-direction: column;
+    }
+
+    .header-section h3 {
+        font-size: 32px;
     }
 }
