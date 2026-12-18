@@ -1,5 +1,5 @@
 @media (max-width: 768px) {
-    /* Keep the full navigation visible; no hamburger or dropdown menu. */
+ 
     nav {
         width: 94%;
         left: 3%;
